@@ -21,7 +21,7 @@ a{color:inherit}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo{width:28px;height:28px;color:var(--acc)}
 .brand b{font:600 21px/1 var(--serif);letter-spacing:.16em;padding-left:.16em}
-nav a{color:var(--mut);font-size:14px;text-decoration:none;padding:5px 13px;border-radius:20px;border:1px solid transparent;transition:color .15s,background .15s}
+nav a{white-space:nowrap;color:var(--mut);font-size:14px;text-decoration:none;padding:5px 13px;border-radius:20px;border:1px solid transparent;transition:color .15s,background .15s}
 nav a:hover{color:var(--acc)}nav a.on{color:var(--acc);background:var(--acc-soft);border-color:var(--acc-line)}
 .navtop{display:flex;gap:4px}.navbot{display:none}
 main{max-width:820px;margin:0 auto;padding:22px 18px 72px}
@@ -90,7 +90,7 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4p
  .bar-in{padding:14px 16px 0}.navtop{display:none}
  .navbot{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;justify-content:space-around;padding:6px 6px calc(6px + env(safe-area-inset-bottom));
   background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line)}
- .navbot a{flex:1;text-align:center;padding:8px 2px;font-size:13.5px;border-radius:12px}
+ .navbot a{flex:1 1 auto;text-align:center;padding:8px 1px;font-size:13px;white-space:nowrap;border-radius:12px}
  main{padding:12px 16px calc(92px + env(safe-area-inset-bottom))}
  .pagehead h1{font-size:24px}
  article{padding:14px 16px 12px}.issues li{padding:12px 16px}
@@ -99,12 +99,12 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4p
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head>
 <body><input type="checkbox" id="cm" class="cm" aria-label="紧凑显示">
-<div class="bar"><div class="bar-in"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 3a13 13 0 0 1 0 26" fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/><circle cx="16" cy="16" r="7" fill="none" stroke="currentColor" stroke-width="2" opacity=".7"/><circle cx="16" cy="16" r="2.6" fill="currentColor"/></svg><b>谛听</b></a><nav class="navtop"><a href="index.html">最新</a><a href="ai.html">AI 前沿</a><a href="sg.html">新加坡</a><a href="x.html">X 热帖</a><a href="archive.html" class=on>往期</a></nav></div></div>
+<div class="bar"><div class="bar-in"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 3a13 13 0 0 1 0 26" fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/><circle cx="16" cy="16" r="7" fill="none" stroke="currentColor" stroke-width="2" opacity=".7"/><circle cx="16" cy="16" r="2.6" fill="currentColor"/></svg><b>谛听</b></a><nav class="navtop"><a href="index.html">最新</a><a href="ai.html">AI 前沿</a><a href="sg.html">新加坡</a><a href="world.html">全球经济</a><a href="archive.html" class=on>往期</a></nav></div></div>
 <main>
 <div class="pagehead"><p class="kicker">往期 · 周四</p><h1>11月19日 晚间</h1><p class="sub">20:35 发布 · 共 2 条</p><div class="counts"><a href="#sg">新加坡<b>2</b></a></div></div><div class="toolrow"><label class="toggle" for="cm">紧凑显示</label></div><h2 id="sg"><span>新加坡</span><i>2 条</i></h2><article data-id="2630860182793f3d"><div class="meta"><span class="chip">经济与财经</span><span>联合早报</span></div><h3><a href="https://www.zaobao.com.sg/finance/singapore/story20261119-10023749" target="_blank" rel="noopener noreferrer nofollow">六个月期国库券收益率升至2.07%，一年半来最高</a></h3><p>最新一批六个月期新加坡政府国库券截止收益率升至2.07%，为2025年5月22日以来最高，上一批为1.86%。MAS 11月19日公布，这批国库券发行规模86亿元，认购倍数1.99倍，上一批为2.45倍。非竞标申购14亿元全数获配，竞争性投标约90%成功获配。</p><div class="later"><b>后续 · 12月3日 晚间</b>MAS 12月3日公布，最新一批六个月期国库券截止收益率为2.09%，上一批为2.07%，仍是2025年5月22日以来最高。本批发行规模85亿元，申购约163亿元，申购倍数1.92倍；非竞标申请全部获分配，竞争性投标约14%获配。</div></article><article data-id="17032afa4af3fa4e"><div class="meta"><span class="chip">交通</span><span>CNA 新加坡</span></div><h3><a href="https://www.channelnewsasia.com/singapore/mrt-rail-reliability-nov-2026-lta-6564726" target="_blank" rel="noopener noreferrer nofollow">10月环线可靠度下降23%，地铁整体表现自纪录高位回落</a></h3><p>陆交局11月19日公布，10月环线平均故障间隔里程降23%，至197万列车公里，9月为257万。环线服务准点率持平于99.31%，10月无超过30分钟的延误。全网平均故障间隔里程降7%至314万列车公里，仍连续第七个月高于200万。数据为初步数字，待事故调查后可能调整。</p><div class="later"><b>后续 · 12月17日 晚间</b>LTA 12月17日公布，11月地铁网络平均故障间隔为315万公里，连续三个月超过300万公里。东西线升至505万公里，为2024年中以来首次破500万公里；南北线因转轨器故障降至199万公里。轻轨整体首次突破100万公里，其中武吉班让轻轨翻倍至134万公里。</div></article><div class="pager"><a href="2026-11-18-am.html">← 11月18日 早间</a><a href="2026-11-21-am.html">11月21日 早间 →</a></div>
 <footer>谛听每天 08:30、12:30、20:30 各出一期，每期只收这一轮新发现的内容；同一件事有新进展时，以“后续”出现在新一期，并附在原条目下。摘要由 AI 根据公开资料生成，可能有误或不完整，请以原文为准。X 上的内容未经核实，仅反映作者的说法。版权归原作者所有，本站只提供摘要和原文链接。</footer>
 </main>
-<nav class="navbot"><a href="index.html">最新</a><a href="ai.html">AI 前沿</a><a href="sg.html">新加坡</a><a href="x.html">X 热帖</a><a href="archive.html" class=on>往期</a></nav>
+<nav class="navbot"><a href="index.html">最新</a><a href="ai.html">AI 前沿</a><a href="sg.html">新加坡</a><a href="world.html">全球经济</a><a href="archive.html" class=on>往期</a></nav>
 <script>(function(){try{
 var d=document,ls=window.localStorage,S={};
 try{S=JSON.parse(ls.getItem('diting-seen')||'{}')}catch(e){}
